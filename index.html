@@ -1,0 +1,717 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Copa do Mundo 2026</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ================================================
+         NAVBAR
+    ================================================= -->
+    <nav class="navbar" role="navigation" aria-label="Menu principal">
+      <a href="#" class="navbar__logo">COPA<span>2026</span></a>
+      <ul class="navbar__nav">
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#selecoes">Seleções</a></li>
+        <li><a href="#grupos">Grupos</a></li>
+        <li><a href="#estrelas">Estrelas</a></li>
+        <li><a href="#sedes">Sedes</a></li>
+        <li><a href="#newsletter">Newsletter</a></li>
+      </ul>
+    </nav>
+
+    <!-- ================================================
+         SEÇÃO 1 — HERO
+         Impacto visual, countdown e CTAs
+    ================================================= -->
+    <section class="hero" id="hero" aria-label="Seção principal">
+      <div class="hero__content">
+        <span class="hero__eyebrow">⚽ FIFA World Cup 2026</span>
+
+        <h1 class="hero__title">
+          O MUNDO<br />
+          PARA <span>AQUI</span>
+        </h1>
+
+        <p class="hero__subtitle">48 seleções · 3 países · 1 campeão</p>
+
+        <div
+          class="countdown"
+          role="timer"
+          aria-label="Contagem regressiva para a grande final"
+        >
+          <p class="countdown__label" id="countdown-label">Grande Final em</p>
+          <div class="countdown__blocks">
+            <div class="countdown__block">
+              <span class="countdown__num" id="days">00</span>
+              <span class="countdown__unit">dias</span>
+            </div>
+            <span class="countdown__sep" aria-hidden="true">:</span>
+            <div class="countdown__block">
+              <span class="countdown__num" id="hours">00</span>
+              <span class="countdown__unit">horas</span>
+            </div>
+            <span class="countdown__sep" aria-hidden="true">:</span>
+            <div class="countdown__block">
+              <span class="countdown__num" id="minutes">00</span>
+              <span class="countdown__unit">min</span>
+            </div>
+            <span class="countdown__sep" aria-hidden="true">:</span>
+            <div class="countdown__block">
+              <span class="countdown__num" id="seconds">00</span>
+              <span class="countdown__unit">seg</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__cta">
+          <a href="#grupos" class="btn btn--primary">Ver Grupos e Jogos →</a>
+          <a href="#selecoes" class="btn btn--secondary">Explorar Seleções</a>
+        </div>
+      </div>
+
+      <div class="hero__scroll" aria-hidden="true">
+        <span>Explorar</span>
+        <div class="hero__scroll-line"></div>
+      </div>
+    </section>
+
+    <div class="secao__divider"></div>
+
+    <!-- ================================================
+         SEÇÃO 2 — SOBRE A COPA
+         Contexto, stats animados e cards informativos
+    ================================================= -->
+    <section class="sobre" id="sobre">
+      <div class="sobre__container">
+        <div class="sobre__topo fade-in">
+          <span class="secao__badge">📖 Sobre o torneio</span>
+          <h2 class="secao__titulo">
+            A COPA QUE <span>REESCREVEU</span> A HISTÓRIA
+          </h2>
+          <p class="sobre__desc">
+            A Copa do Mundo FIFA 2026 marca o início de uma nova era do futebol
+            mundial. Pela primeira vez na história, 48 seleções disputam o
+            título, com jogos espalhados por três nações e um formato inédito
+            que promete mais emoção, mais surpresas e mais heróis inesperados.
+          </p>
+        </div>
+
+        <!-- Stats: data-target é lido pelo JS para o countUp -->
+        <div class="sobre__stats">
+          <div class="sobre__stat fade-in">
+            <span class="sobre__stat-num" data-target="48">0</span>
+            <span class="sobre__stat-label">Seleções</span>
+          </div>
+          <div class="sobre__stat fade-in">
+            <span class="sobre__stat-num" data-target="3">0</span>
+            <span class="sobre__stat-label">Países-sede</span>
+          </div>
+          <div class="sobre__stat fade-in">
+            <span class="sobre__stat-num" data-target="104">0</span>
+            <span class="sobre__stat-label">Jogos no total</span>
+          </div>
+          <div class="sobre__stat fade-in">
+            <span class="sobre__stat-num" data-target="96">0</span>
+            <span class="sobre__stat-label">Anos de história</span>
+          </div>
+        </div>
+
+        <div class="sobre__cards">
+          <div class="sobre__card fade-in">
+            <span class="sobre__card-icon">🏆</span>
+            <h3 class="sobre__card-titulo">Centenário</h3>
+            <p class="sobre__card-texto">
+              Em 2026, o futebol mundial celebra quase um século desde a
+              primeira Copa, realizada no Uruguai em 1930. Noventa e seis anos
+              de história, paixão e rivalidades que moldaram o esporte mais
+              amado do planeta.
+            </p>
+          </div>
+          <div class="sobre__card fade-in">
+            <span class="sobre__card-icon">🌎</span>
+            <h3 class="sobre__card-titulo">Três Nações</h3>
+            <p class="sobre__card-texto">
+              Pela primeira vez, três países compartilham a sede: Estados
+              Unidos, México e Canadá. Um torneio que atravessa continentes,
+              fusos horários e culturas — unindo a América do Norte em torno do
+              futebol.
+            </p>
+          </div>
+          <div class="sobre__card fade-in">
+            <span class="sobre__card-icon">⚡</span>
+            <h3 class="sobre__card-titulo">Novo Formato</h3>
+            <p class="sobre__card-texto">
+              48 seleções em 16 grupos de 3 times. Mais confrontos, mais zebras,
+              mais histórias — o torneio mais imprevisível da história do
+              futebol mundial.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="secao__divider"></div>
+
+    <!-- ================================================
+         SEÇÃO 3 — SELEÇÕES FAVORITAS
+         Cards com filtro por continente
+    ================================================= -->
+    <section class="selecoes" id="selecoes">
+      <div class="selecoes__container">
+        <div class="selecoes__topo fade-in">
+          <span class="secao__badge">🏳️ Seleções</span>
+          <h2 class="secao__titulo">AS <span>FAVORITAS</span> AO TÍTULO</h2>
+          <p class="selecoes__desc">
+            Oito seleções que chegam com favoritismo, história e estrelas para
+            brigar pelo troféu mais cobiçado do futebol mundial.
+          </p>
+        </div>
+
+        <!-- data-filtro: valor lido pelo JS ao clicar -->
+        <div class="sel__filtros fade-in">
+          <button class="sel__filtro ativo" data-filtro="todos">Todos</button>
+          <button class="sel__filtro" data-filtro="america">América</button>
+          <button class="sel__filtro" data-filtro="europa">Europa</button>
+        </div>
+
+        <!-- data-continente: usado pelo JS para mostrar/ocultar -->
+        <div class="sel__grid fade-in">
+          <div class="sel__card" data-continente="america">
+            <div class="sel__card-topo">
+              <span class="sel__bandeira">🇦🇷</span>
+              <span class="sel__rank">#1 FIFA</span>
+            </div>
+            <h3 class="sel__pais">Argentina</h3>
+            <p class="sel__tecnico">Lionel Scaloni</p>
+            <p class="sel__destaque">Campeã defensora · Era Messi</p>
+          </div>
+
+          <div class="sel__card" data-continente="europa">
+            <div class="sel__card-topo">
+              <span class="sel__bandeira">🇫🇷</span>
+              <span class="sel__rank">#2 FIFA</span>
+            </div>
+            <h3 class="sel__pais">França</h3>
+            <p class="sel__tecnico">Didier Deschamps</p>
+            <p class="sel__destaque">Mbappé e nova geração</p>
+          </div>
+
+          <div class="sel__card" data-continente="europa">
+            <div class="sel__card-topo">
+              <span class="sel__bandeira">🇪🇸</span>
+              <span class="sel__rank">#3 FIFA</span>
+            </div>
+            <h3 class="sel__pais">Espanha</h3>
+            <p class="sel__tecnico">Luis de la Fuente</p>
+            <p class="sel__destaque">Bicampeã europeia</p>
+          </div>
+
+          <div class="sel__card" data-continente="america">
+            <div class="sel__card-topo">
+              <span class="sel__bandeira">🇧🇷</span>
+              <span class="sel__rank">#4 FIFA</span>
+            </div>
+            <h3 class="sel__pais">Brasil</h3>
+            <p class="sel__tecnico">Carlo Ancelotti</p>
+            <p class="sel__destaque">5 títulos · Maior da história</p>
+          </div>
+
+          <div class="sel__card" data-continente="europa">
+            <div class="sel__card-topo">
+              <span class="sel__bandeira">🇬🇧</span>
+              <span class="sel__rank">#5 FIFA</span>
+            </div>
+            <h3 class="sel__pais">Inglaterra</h3>
+            <p class="sel__tecnico">Thomas Tuchel</p>
+            <p class="sel__destaque">Geração de ouro · Bellingham</p>
+          </div>
+
+          <div class="sel__card" data-continente="europa">
+            <div class="sel__card-topo">
+              <span class="sel__bandeira">🇵🇹</span>
+              <span class="sel__rank">#6 FIFA</span>
+            </div>
+            <h3 class="sel__pais">Portugal</h3>
+            <p class="sel__tecnico">Roberto Martínez</p>
+            <p class="sel__destaque">Bruno Fernandes lidera</p>
+          </div>
+
+          <div class="sel__card" data-continente="europa">
+            <div class="sel__card-topo">
+              <span class="sel__bandeira">🇳🇱</span>
+              <span class="sel__rank">#7 FIFA</span>
+            </div>
+            <h3 class="sel__pais">Países Baixos</h3>
+            <p class="sel__tecnico">Ronald Koeman</p>
+            <p class="sel__destaque">Van Dijk comanda defesa</p>
+          </div>
+
+          <div class="sel__card" data-continente="europa">
+            <div class="sel__card-topo">
+              <span class="sel__bandeira">🇩🇪</span>
+              <span class="sel__rank">#13 FIFA</span>
+            </div>
+            <h3 class="sel__pais">Alemanha</h3>
+            <p class="sel__tecnico">Julian Nagelsmann</p>
+            <p class="sel__destaque">Reconstrução completa</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="secao__divider"></div>
+
+    <!-- ================================================
+         SEÇÃO 4 — FASE DE GRUPOS
+         8 grupos em destaque, 3 times por grupo
+    ================================================= -->
+    <section class="grupos" id="grupos">
+      <div class="grupos__container">
+        <div class="grupos__topo fade-in">
+          <span class="secao__badge">📋 Fase de grupos</span>
+          <h2 class="secao__titulo">A <span>BATALHA</span> COMEÇA AQUI</h2>
+          <p class="grupos__desc">
+            16 grupos, 3 seleções cada. Os dois melhores de cada grupo avançam
+            para o mata-mata. Confira os grupos em destaque.
+          </p>
+        </div>
+
+        <!-- Grade de 8 grupos — 4 colunas no desktop -->
+        <div class="grp__grid fade-in">
+          <div class="grp__card">
+            <div class="grp__header">
+              <span class="grp__letra">A</span>
+              <span class="grp__sede-pais">🇲🇽 Sede: México</span>
+            </div>
+            <ul class="grp__times">
+              <li class="grp__time">
+                <span class="grp__flag">🇲🇽</span>
+                <span class="grp__nome">México</span>
+                <span class="grp__tag grp__tag--sede">Sede</span>
+              </li>
+              <li class="grp__time">
+                <span class="grp__flag">🇪🇨</span>
+                <span class="grp__nome">Equador</span>
+              </li>
+              <li class="grp__time">
+                <span class="grp__flag">🇧🇴</span>
+                <span class="grp__nome">Bolívia</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="grp__card">
+            <div class="grp__header">
+              <span class="grp__letra">B</span>
+              <span class="grp__sede-pais">🇺🇸 Sede: EUA</span>
+            </div>
+            <ul class="grp__times">
+              <li class="grp__time">
+                <span class="grp__flag">🇺🇸</span>
+                <span class="grp__nome">Estados Unidos</span>
+                <span class="grp__tag grp__tag--sede">Sede</span>
+              </li>
+              <li class="grp__time">
+                <span class="grp__flag">🇵🇦</span>
+                <span class="grp__nome">Panamá</span>
+              </li>
+              <li class="grp__time">
+                <span class="grp__flag">🇯🇲</span>
+                <span class="grp__nome">Jamaica</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="grp__card">
+            <div class="grp__header">
+              <span class="grp__letra">C</span>
+              <span class="grp__sede-pais">🇨🇦 Sede: Canadá</span>
+            </div>
+            <ul class="grp__times">
+              <li class="grp__time">
+                <span class="grp__flag">🇨🇦</span>
+                <span class="grp__nome">Canadá</span>
+                <span class="grp__tag grp__tag--sede">Sede</span>
+              </li>
+              <li class="grp__time">
+                <span class="grp__flag">🇲🇦</span>
+                <span class="grp__nome">Marrocos</span>
+              </li>
+              <li class="grp__time">
+                <span class="grp__flag">🇧🇪</span>
+                <span class="grp__nome">Bélgica</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="grp__card">
+            <div class="grp__header">
+              <span class="grp__letra">D</span>
+              <span class="grp__sede-pais">🌎 América do Sul</span>
+            </div>
+            <ul class="grp__times">
+              <li class="grp__time">
+                <span class="grp__flag">🇧🇷</span>
+                <span class="grp__nome">Brasil</span>
+              </li>
+              <li class="grp__time">
+                <span class="grp__flag">🇨🇴</span>
+                <span class="grp__nome">Colômbia</span>
+              </li>
+              <li class="grp__time">
+                <span class="grp__flag">🇵🇾</span>
+                <span class="grp__nome">Paraguai</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="grp__card">
+            <div class="grp__header">
+              <span class="grp__letra">E</span>
+              <span class="grp__sede-pais">🌍 Europa · África</span>
+            </div>
+            <ul class="grp__times">
+              <li class="grp__time">
+                <span class="grp__flag">🇫🇷</span>
+                <span class="grp__nome">França</span>
+              </li>
+              <li class="grp__time">
+                <span class="grp__flag">🇩🇿</span>
+                <span class="grp__nome">Argélia</span>
+              </li>
+              <li class="grp__time">
+                <span class="grp__flag">🇳🇬</span>
+                <span class="grp__nome">Nigéria</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="grp__card">
+            <div class="grp__header">
+              <span class="grp__letra">F</span>
+              <span class="grp__sede-pais">🌍 Europa · Ásia</span>
+            </div>
+            <ul class="grp__times">
+              <li class="grp__time">
+                <span class="grp__flag">🇪🇸</span>
+                <span class="grp__nome">Espanha</span>
+              </li>
+              <li class="grp__time">
+                <span class="grp__flag">🇭🇷</span>
+                <span class="grp__nome">Croácia</span>
+              </li>
+              <li class="grp__time">
+                <span class="grp__flag">🇯🇵</span>
+                <span class="grp__nome">Japão</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="grp__card">
+            <div class="grp__header">
+              <span class="grp__letra">G</span>
+              <span class="grp__sede-pais">🌍 Europa · África</span>
+            </div>
+            <ul class="grp__times">
+              <li class="grp__time">
+                <span class="grp__flag">🇬🇧</span>
+                <span class="grp__nome">Inglaterra</span>
+              </li>
+              <li class="grp__time">
+                <span class="grp__flag">🇵🇹</span>
+                <span class="grp__nome">Portugal</span>
+              </li>
+              <li class="grp__time">
+                <span class="grp__flag">🇸🇳</span>
+                <span class="grp__nome">Senegal</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="grp__card">
+            <div class="grp__header">
+              <span class="grp__letra">H</span>
+              <span class="grp__sede-pais">🌍 Europa</span>
+            </div>
+            <ul class="grp__times">
+              <li class="grp__time">
+                <span class="grp__flag">🇩🇪</span>
+                <span class="grp__nome">Alemanha</span>
+              </li>
+              <li class="grp__time">
+                <span class="grp__flag">🇳🇱</span>
+                <span class="grp__nome">Países Baixos</span>
+              </li>
+              <li class="grp__time">
+                <span class="grp__flag">🇵🇱</span>
+                <span class="grp__nome">Polônia</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="secao__divider"></div>
+
+    <!-- ================================================
+         SEÇÃO 5 — ESTRELAS DO TORNEIO
+         Cards de jogadores em destaque
+    ================================================= -->
+    <section class="estrelas" id="estrelas">
+      <div class="estrelas__container">
+        <div class="estrelas__topo fade-in">
+          <span class="secao__badge">⭐ Jogadores</span>
+          <h2 class="secao__titulo">AS <span>ESTRELAS</span> DO TORNEIO</h2>
+          <p class="estrelas__desc">
+            Os atletas que prometem iluminar os gramados e decidir o destino de
+            suas seleções na Copa do Mundo 2026.
+          </p>
+        </div>
+
+        <div class="str__grid fade-in">
+          <div class="str__card">
+            <div class="str__card-topo">
+              <span class="str__bandeira">🇦🇷</span>
+              <span class="str__posicao">ATA</span>
+            </div>
+            <h3 class="str__nome">Lionel Messi</h3>
+            <p class="str__clube">Inter Miami · Argentina</p>
+            <p class="str__frase">"O maior de todos os tempos"</p>
+          </div>
+
+          <div class="str__card">
+            <div class="str__card-topo">
+              <span class="str__bandeira">🇫🇷</span>
+              <span class="str__posicao">ATA</span>
+            </div>
+            <h3 class="str__nome">Kylian Mbappé</h3>
+            <p class="str__clube">Real Madrid · França</p>
+            <p class="str__frase">"Velocidade e técnica imparáveis"</p>
+          </div>
+
+          <div class="str__card">
+            <div class="str__card-topo">
+              <span class="str__bandeira">🇬🇧</span>
+              <span class="str__posicao">MEI</span>
+            </div>
+            <h3 class="str__nome">Jude Bellingham</h3>
+            <p class="str__clube">Real Madrid · Inglaterra</p>
+            <p class="str__frase">"Energia e liderança nato"</p>
+          </div>
+
+          <div class="str__card">
+            <div class="str__card-topo">
+              <span class="str__bandeira">🇧🇷</span>
+              <span class="str__posicao">ATA</span>
+            </div>
+            <h3 class="str__nome">Vinicius Jr.</h3>
+            <p class="str__clube">Real Madrid · Brasil</p>
+            <p class="str__frase">"Drible e criatividade únicos"</p>
+          </div>
+
+          <div class="str__card">
+            <div class="str__card-topo">
+              <span class="str__bandeira">🇪🇸</span>
+              <span class="str__posicao">ATA</span>
+            </div>
+            <h3 class="str__nome">Lamine Yamal</h3>
+            <p class="str__clube">Barcelona · Espanha</p>
+            <p class="str__frase">"O prodígio da nova geração"</p>
+          </div>
+
+          <div class="str__card">
+            <div class="str__card-topo">
+              <span class="str__bandeira">🇪🇸</span>
+              <span class="str__posicao">MEI</span>
+            </div>
+            <h3 class="str__nome">Pedri</h3>
+            <p class="str__clube">Barcelona · Espanha</p>
+            <p class="str__frase">"Controle e visão de jogo raros"</p>
+          </div>
+
+          <div class="str__card">
+            <div class="str__card-topo">
+              <span class="str__bandeira">🇪🇸</span>
+              <span class="str__posicao">MEI</span>
+            </div>
+            <h3 class="str__nome">Rodri</h3>
+            <p class="str__clube">Manchester City · Espanha</p>
+            <p class="str__frase">"Arquiteto do jogo espanhol"</p>
+          </div>
+
+          <div class="str__card">
+            <div class="str__card-topo">
+              <span class="str__bandeira">🇩🇪</span>
+              <span class="str__posicao">MEI</span>
+            </div>
+            <h3 class="str__nome">Florian Wirtz</h3>
+            <p class="str__clube">Bayern München · Alemanha</p>
+            <p class="str__frase">"O talento da nova Alemanha"</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="secao__divider"></div>
+
+    <!-- ================================================
+         SEÇÃO 6 — SEDES E ESTÁDIOS
+         Cards dos principais estádios da Copa
+    ================================================= -->
+    <section class="sedes" id="sedes">
+      <div class="sedes__container">
+        <div class="sedes__topo fade-in">
+          <span class="secao__badge">🏟️ Estádios</span>
+          <h2 class="secao__titulo">
+            ONDE A <span>HISTÓRIA</span> SERÁ ESCRITA
+          </h2>
+          <p class="sedes__desc">
+            Três países, dezesseis cidades, estádios icônicos. Conheça as arenas
+            que vão receber os maiores jogos do mundo.
+          </p>
+        </div>
+
+        <div class="sed__grid fade-in">
+          <!-- data-pais: usado pelo JS para filtro futuro -->
+          <div class="sed__card" data-pais="eua">
+            <div class="sed__card-topo">
+              <span class="sed__pais-flag">🇺🇸</span>
+              <span class="sed__tag sed__tag--final">🏆 Final</span>
+            </div>
+            <h3 class="sed__estadio">MetLife Stadium</h3>
+            <p class="sed__cidade">East Rutherford, New Jersey</p>
+            <p class="sed__cap">82.500 lugares</p>
+          </div>
+
+          <div class="sed__card" data-pais="eua">
+            <div class="sed__card-topo">
+              <span class="sed__pais-flag">🇺🇸</span>
+              <span class="sed__tag">Semi</span>
+            </div>
+            <h3 class="sed__estadio">Rose Bowl</h3>
+            <p class="sed__cidade">Pasadena, Califórnia</p>
+            <p class="sed__cap">92.542 lugares</p>
+          </div>
+
+          <div class="sed__card" data-pais="eua">
+            <div class="sed__card-topo">
+              <span class="sed__pais-flag">🇺🇸</span>
+              <span class="sed__tag">Grupo</span>
+            </div>
+            <h3 class="sed__estadio">AT&T Stadium</h3>
+            <p class="sed__cidade">Arlington, Texas</p>
+            <p class="sed__cap">80.000 lugares</p>
+          </div>
+
+          <div class="sed__card" data-pais="eua">
+            <div class="sed__card-topo">
+              <span class="sed__pais-flag">🇺🇸</span>
+              <span class="sed__tag">Grupo</span>
+            </div>
+            <h3 class="sed__estadio">SoFi Stadium</h3>
+            <p class="sed__cidade">Inglewood, Califórnia</p>
+            <p class="sed__cap">70.240 lugares</p>
+          </div>
+
+          <div class="sed__card" data-pais="mexico">
+            <div class="sed__card-topo">
+              <span class="sed__pais-flag">🇲🇽</span>
+              <span class="sed__tag sed__tag--icone">⚽ Ícone</span>
+            </div>
+            <h3 class="sed__estadio">Estadio Azteca</h3>
+            <p class="sed__cidade">Cidade do México</p>
+            <p class="sed__cap">87.523 lugares</p>
+          </div>
+
+          <div class="sed__card" data-pais="canada">
+            <div class="sed__card-topo">
+              <span class="sed__pais-flag">🇨🇦</span>
+              <span class="sed__tag">Grupo</span>
+            </div>
+            <h3 class="sed__estadio">BC Place</h3>
+            <p class="sed__cidade">Vancouver, Colúmbia Britânica</p>
+            <p class="sed__cap">54.500 lugares</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================
+         SEÇÃO 7 — NEWSLETTER + FOOTER
+         Captura de e-mail e navegação final
+    ================================================= -->
+    <section class="newsletter" id="newsletter">
+      <div class="news__container">
+        <div class="news__conteudo fade-in">
+          <span class="secao__badge">📬 Newsletter</span>
+          <h2 class="secao__titulo">NÃO PERCA <span>NENHUM JOGO</span></h2>
+          <p class="news__desc">
+            Receba atualizações, resultados e curiosidades diretamente no seu
+            e-mail durante toda a Copa.
+          </p>
+
+          <!-- id="news-form" usado pelo JS para validação -->
+          <div class="news__form" id="news-form">
+            <input
+              type="email"
+              class="news__input"
+              id="news-email"
+              placeholder="seu@email.com"
+              aria-label="Seu endereço de e-mail"
+            />
+            <button class="news__btn" id="news-btn" type="button">
+              Inscrever →
+            </button>
+          </div>
+
+          <!-- Mensagem de feedback exibida pelo JS -->
+          <p class="news__feedback" id="news-feedback" aria-live="polite"></p>
+
+          <p class="news__aviso">Sem spam. Cancele quando quiser.</p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer__container">
+        <div class="footer__topo">
+          <a href="#" class="navbar__logo footer__logo"
+            >COPA<span>2026</span></a
+          >
+          <nav class="footer__nav" aria-label="Navegação do rodapé">
+            <a href="#sobre">Sobre</a>
+            <a href="#selecoes">Seleções</a>
+            <a href="#grupos">Grupos</a>
+            <a href="#estrelas">Estrelas</a>
+            <a href="#sedes">Sedes</a>
+            <a href="#newsletter">Newsletter</a>
+          </nav>
+        </div>
+
+        <div class="footer__linha"></div>
+
+        <div class="footer__base">
+          <p class="footer__copy">
+            © 2026 Copa do Mundo FIFA · Projeto educacional de desenvolvimento
+            web
+          </p>
+          <a href="#hero" class="footer__top">↑ Voltar ao topo</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
